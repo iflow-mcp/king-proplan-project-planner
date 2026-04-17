@@ -1,5 +1,5 @@
 {
-  "name": "@proplandev/mcp",
+  "name": "@iflow-mcp/king-proplan-project-planner",
   "version": "1.0.12",
   "description": "MCP server for Claude Code — persistent project memory, session continuity, and structural repo analysis",
   "type": "module",
@@ -8,7 +8,7 @@
     "node": ">=18"
   },
   "bin": {
-    "proplan-mcp": "cli.js"
+    "iflow-mcp-king-proplan-project-planner": "cli.js"
   },
   "scripts": {
     "start": "node index.js",
